@@ -1,18 +1,31 @@
-![Nama Gambar atau Logo](asset/github-header-banner.png)
+![Banner](asset/banner.png)
 
 ---
 
-### About Me :
+<table border="0">
+  <tr>
+    <td width="130" align="center" valign="middle">
+      <img src="asset/logo-me.png" alt="Logo Marmut" width="110" />
+    </td>
+    <td valign="middle">
+      <h3>About Me</h3>
+      <p>
+        Pengembang di balik <strong>MarMut</strong> yang berfokus pada rekayasa perangkat lunak dan teknologi web modern. Memiliki minat kuat pada kolaborasi <em>open source</em>, perancangan identitas visual (logo), serta eksplorasi arsitektur kode baru.
+      </p>
+    </td>
+  </tr>
+</table>
 
-- Saya sedang mendalami pengembangan perangkat lunak dan teknologi web.
-- Tertarik dengan open source, pembuatan logo/desain kreatif, dan eksplorasi kode baru.
-- Email : [email@example.com](mailto:email@example.com)
+- **Identitas:** Pemilik & Pengembang MarMut
+- **Bidang Keahlian:** Rekayasa Perangkat Lunak & Pengembangan Web
+- **Minat:** *Open Source*, Desain Logo & Identitas Visual, Eksplorasi Kode
+- **Tautan:** [Logo Identitas Saya](asset/logo-me.png) | [LinkedIn](https://linkedin.com) | [Portofolio](https://website-anda.com)
 
 ---
 
 ### Preferred Tech Stack :
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,py,php,tailwind,react,laravel,git,github,vscode)](https://skillicons.dev)
+[![Preferred Tech Stack](https://skillicons.dev/icons?i=js,ts,html,css,py,php,tailwind,react,laravel,git,github,vscode)](https://skillicons.dev)
 
 ---
 
