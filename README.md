@@ -23,5 +23,6 @@
 ---
 
 <p align="center">
-  <img src="asset/marmut-footer.svg" alt="MarMut by Muttakin" />
+  <img src="asset/MarMut-by-Mutt.png" alt="MarMut by Muttakin" />
 </p>
+
