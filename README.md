@@ -2,7 +2,7 @@
 
 ---
 
-###  Tentang Saya
+### Tentang Saya
 
 - Saya sedang mendalami pengembangan perangkat lunak dan teknologi web.
 - Tertarik dengan open source, pembuatan logo/desain kreatif, dan eksplorasi kode baru.
@@ -22,13 +22,7 @@
 
 ---
 
-
-
-  <div style="display: table; margin: -20px auto 0 auto; text-align: left;">
-    <div style="display: flex; justify-content: flex-end;">
-      <span style="font-size: 11px; font-weight: normal; color: #777; font-family: 'Times New Roman', serif;">by Muttakin</span>
-    </div>
-    <h1 style="font-size: 40px; margin: 0; line-height: 1; font-family: 'Times New Roman', serif; font-weight: normal;">MarMut</h1>
-  </div>
-
-
+<div align="center">
+  <sub>by Muttakin</sub>
+  <h1>MarMut</h1>
+</div>
