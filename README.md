@@ -22,7 +22,6 @@
 
 ---
 
-<div align="center">
-  <sub>by Muttakin</sub>
-  <h1>MarMut</h1>
-</div>
+<p align="center">
+  <img src="asset/marmut-footer.svg" alt="MarMut by Muttakin" />
+</p>
