@@ -1,14 +1,3 @@
-<p align="center">
-  <img src="asset/logo-saya.svg" width="180" alt="Logo Marmut" />
-
-<!-- Logo Saya -->
-  <div style="display: table; margin: -20px auto 0 auto; text-align: left;">
-    <div style="display: flex; justify-content: flex-end;">
-      <span style="font-size: 11px; font-weight: normal; color: #777; font-family: 'Times New Roman', serif;">by Muttakin</span>
-    </div>
-    <h1 style="font-size: 40px; margin: 0; line-height: 1; font-family: 'Times New Roman', serif; font-weight: normal;">MarMut</h1>
-  </div>
-
 ![Nama Gambar atau Logo](asset/github-header-banner.png)
 
 ---
@@ -33,4 +22,13 @@
 
 ---
 
-<p align="center"><i>Terima kasih sudah mampir ke profil GitHub saya!</i></p>
+
+
+  <div style="display: table; margin: -20px auto 0 auto; text-align: left;">
+    <div style="display: flex; justify-content: flex-end;">
+      <span style="font-size: 11px; font-weight: normal; color: #777; font-family: 'Times New Roman', serif;">by Muttakin</span>
+    </div>
+    <h1 style="font-size: 40px; margin: 0; line-height: 1; font-family: 'Times New Roman', serif; font-weight: normal;">MarMut</h1>
+  </div>
+
+
